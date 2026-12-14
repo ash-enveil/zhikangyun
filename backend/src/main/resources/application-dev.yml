@@ -1,0 +1,7 @@
+logging:
+  level:
+    root: info
+    com.zhikang: debug
+    # 屏蔽框架底层的 debug 日志（课程要求）
+    org.springframework: warn
+    org.mybatis: warn

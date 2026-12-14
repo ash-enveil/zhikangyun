@@ -1,0 +1,9 @@
+mybatis-plus:
+  configuration:
+    # 自己调试时想清静一点，就把 SQL 日志关掉
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+
+logging:
+  level:
+    root: warn
+    com.zhikang: info

@@ -1,0 +1,9 @@
+* text=auto
+
+# Windows 批处理必须是 CRLF，否则 cmd.exe 会按错误位置断行，
+# 出现 "'else' 不是内部或外部命令" 这类解析错误。
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 脚本必须在 macOS / Linux 上保持 LF。
+*.sh text eol=lf
